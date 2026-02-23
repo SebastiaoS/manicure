@@ -1,0 +1,623 @@
+/* =========================
+   RESET / BOX-SIZING
+========================= */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* =========================
+   TIPOGRAFIA GLOBAL
+========================= */
+body, p,li, a, label {
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    line-height: 1.6;
+    background-color: #F3EFEF;
+}
+
+
+h1, h2, h3, .titulo {
+    font-family: 'Dancing Script', cursive;
+    color: #F5AFAF;
+}
+
+/* =========================
+   HEADER - FX-LOGO AMPLIADO
+========================= */
+.fx-logo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 60px; /* aumentamos o padding */
+    background: linear-gradient(90deg, #FCF8F8, #FBEFEF, #F9DFDF, #F5AFAF); /* gradiente suave */
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05); /* leve sombra */
+}
+
+.logo {
+    height: 100px; /* aumentamos a logo */
+    transition: transform 0.3s;
+}
+
+.logo:hover {
+    transform: scale(1.05); /* leve zoom ao passar o mouse */
+}
+
+.nav-links ul {
+    display: flex;
+    list-style: none;
+    gap: 35px; /* espaçamento maior entre links */
+    margin: 0;
+    padding: 0;
+    align-items: center;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 600;
+    font-size: 17px; /* aumentamos a fonte */
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #F5AFAF;
+    transform: scale(1.05);
+}
+
+
+/* =========================
+   HERO SECTION
+========================= */
+.hero {
+    background-color: #F8EDED;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    max-width: 100vw;
+    margin: 0 auto 30px auto;
+    text-align: center;
+}
+
+.btn-hero {
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: #F5AFAF;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.btn-hero:hover {
+    background-color: #e79898;
+}
+
+/* =========================
+   SERVIÇOS
+========================= */
+.fx-servicos {
+    text-align: center;
+}
+
+.fx-servicos .processo {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    justify-items: center;
+}
+
+.fx-servicos .processo img {
+    width: 100%;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.fx-servicos .processo img:hover {
+    transform: scale(1.05);
+}
+
+/* =========================
+   GALERIA DE FOTOS
+========================= */
+.fx-galeria {
+    text-align: center;
+}
+
+.produto {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    justify-items: center;
+}
+
+.produto img {
+    width: 100%;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.produto img:hover {
+    transform: scale(1.05);
+}
+
+/* =========================
+   DEPOIMENTOS
+========================= */
+.fx-testemunho {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.testemunho {
+    background-color: #fff0f5;
+    padding: 20px;
+    border-radius: 15px;
+    width: 300px;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.estrelas {
+    color: #ffcc00;
+    margin-bottom: 10px;
+}
+
+.txt {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.nome {
+    font-weight: 600;
+}
+
+/* =========================
+   FORMULÁRIO / CONTATO
+========================= */
+form {
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 25px;
+    background-color: #F8EDED;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+form label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+form input,
+form select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 18px;
+    border: 1px solid #F9DFDF;
+    border-radius: 6px;
+    font-size: 14px;
+    background-color: #fff;
+}
+
+form input:focus,
+form select:focus {
+    outline: none;
+    border-color: #F5AFAF;
+}
+
+form button {
+    width: 100%;
+    padding: 12px;
+    background-color: #F5AFAF;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background-color: #e79898;
+}
+
+/* =========================
+   FOOTER
+========================= */
+.fx-voltar {
+    text-align: center;
+    padding: 20px 0;
+    background-color: #fff;
+}
+
+.fx-voltar a.voltar {
+    color: #F5AFAF;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.fx-voltar a.voltar:hover {
+    text-decoration: underline;
+}
+
+/* =========================
+   RESPONSIVIDADE
+========================= */
+@media (max-width: 768px) {
+    .fx-logo {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .fx-servicos .processo,
+    .produto {
+        grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    }
+
+    form {
+        margin: 20px;
+        padding: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero h1 {
+        font-size: 24px;
+    }
+
+    .btn-hero {
+        padding: 10px 20px;
+    }
+}/* =========================
+   SERVIÇOS - AJUSTES RESPONSIVOS
+========================= */
+.fx-servicos {
+    text-align: center; /* título centralizado */
+    padding: 80px 20px;
+}
+
+.fx-servicos .titulo {
+    margin-bottom: 30px; /* espaço abaixo do título */
+    font-size: 32px; /* tamanho adequado do título */
+}
+
+/* Lista de serviços em linha única */
+.nav-links-processo {
+    display: flex;
+    justify-content: center; /* centraliza horizontalmente */
+    gap: 50px; /* espaçamento entre itens */
+    list-style: none;
+    margin-bottom: 40px; /* espaço abaixo da lista */
+    padding: 0;
+    flex-wrap: wrap; /* quebra linha em telas pequenas */
+}
+
+.nav-links-processo li {
+    font-weight: 600;
+    font-size: 16px;
+}
+
+/* Grid de imagens do processo */
+.fx-servicos .processo {
+    display: flex;
+    justify-content: center; /* centraliza imagens horizontalmente */
+    flex-wrap: wrap; /* quebra para próxima linha se não couber */
+    gap: 20px; /* espaçamento entre imagens */
+}
+
+.fx-servicos .processo img {
+    width: 150px;   /* tamanho fixo de todas as imagens */
+    height: 150px;  /* tamanho fixo, mantendo proporção quadrada */
+    object-fit: cover; /* mantém a imagem bem centralizada e cortada se necessário */
+    border-radius: 10px;
+    transition: transform 0.3s;
+    cursor: pointer;
+}
+
+.fx-servicos .processo img:hover {
+    transform: scale(3); /* aumenta 3x ao passar o mouse */
+    z-index: 10; /* garante que fique sobre outras imagens */
+    position: relative; /* necessário para o z-index */
+}
+
+/* =========================
+   RESPONSIVIDADE
+========================= */
+@media (max-width: 1024px) {
+    .nav-links-processo {
+        gap: 35px; /* reduz gap em telas médias */
+    }
+    .fx-servicos .processo img {
+        width: 130px;
+        height: 130px;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav-links-processo {
+        gap: 25px; /* ainda menor para tablets */
+    }
+    .fx-servicos .processo img {
+        width: 120px;
+        height: 120px;
+    }
+}
+
+@media (max-width: 480px) {
+    .nav-links-processo {
+        flex-direction: column; /* em telas muito pequenas, lista vira coluna */
+        gap: 15px;
+    }
+    .fx-servicos .processo img {
+        width: 100px;
+        height: 100px;
+    }
+    .fx-servicos .titulo {
+        font-size: 26px; /* ajusta título em mobile */
+    }
+}
+/* =========================
+   GALERIA DE FOTOS - AJUSTES
+========================= */
+.fx-galeria {
+    text-align: center; /* título centralizado */
+    padding: 80px 20px;
+}
+
+.fx-galeria .titulo {
+    margin-bottom: 30px;
+    font-size: 32px;
+    font-family: 'Dancing Script', cursive;
+    color: #F5AFAF;
+}
+
+/* Grid de imagens da galeria */
+.produto {
+    display: flex;
+    justify-content: center; /* centraliza imagens horizontalmente */
+    flex-wrap: wrap; /* permite quebra de linha */
+    gap: 20px; /* espaçamento entre imagens */
+}
+
+.produto img {
+    width: 150px;  /* tamanho fixo das imagens */
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: transform 0.3s;
+    cursor: pointer;
+}
+
+.produto img:hover {
+    transform: scale(3); /* aumenta 3x ao passar o mouse */
+    z-index: 10;
+    position: relative;
+}
+
+/* =========================
+   RESPONSIVIDADE
+========================= */
+@media (max-width: 1024px) {
+    .produto img {
+        width: 130px;
+        height: 130px;
+    }
+}
+
+@media (max-width: 768px) {
+    .produto img {
+        width: 120px;
+        height: 120px;
+    }
+}
+
+@media (max-width: 480px) {
+    .produto img {
+        width: 100px;
+        height: 100px;
+    }
+    .fx-galeria .titulo {
+        font-size: 26px; /* título menor em mobile */
+    }
+}
+
+/* =========================
+   DEPOIMENTOS - TEXTO E NOME COLADOS
+========================= */
+.fx-depoimentos {
+    text-align: center; /* título centralizado */
+    padding: 80px 20px;
+}
+
+.fx-depoimentos .titulo {
+    font-family: 'Dancing Script', cursive;
+    font-size: 32px;
+    color: #F5AFAF;
+    margin-bottom: 40px;
+}
+.testemunho {
+    background-color: #fff4f7; /* fundo uniforme */
+    padding: 20px; /* padding único */
+    border-radius: 15px;
+    width: 300px;
+    display: flex;
+    flex-direction: column; /* organiza estrelas, texto e nome */
+    justify-content: flex-start; /* mantém conteúdo no topo */
+    position: ;
+}
+
+/* Estrelas */
+.estrelas {
+    color: #ffcc00;
+    -webkit-text-stroke: 0.5px #333;
+    text-stroke: 0.5px #333;
+    font-size: 18px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* Texto centralizado dentro do card */
+.txt {
+    font-size: 14px;
+    text-align: center;
+    margin: 0; /* remove todas as margens */
+    padding: 0; /* remove qualquer padding extra */
+}
+
+/* Nome da cliente no canto inferior direito, colado ao texto */
+.nome {
+    font-weight: 600;
+    font-size: 13px;
+    text-align: right;
+    margin: 0; /* remove espaço extra */
+    padding: 0;
+}
+
+/* =========================
+   RESPONSIVIDADE
+========================= */
+@media (max-width: 768px) {
+    .testemunho {
+        width: 80%;
+    }
+}
+
+@media (max-width: 480px) {
+    .testemunho {
+        width: 100%;
+    }
+    .estrelas {
+        font-size: 16px;
+    }
+    .txt {
+        font-size: 13px;
+    }
+    .nome {
+        font-size: 12px;
+    }
+}
+
+/* =========================
+   FX-ENCONTRAR / CONTATO
+========================= */
+.fx-encontrar {
+    text-align: center; /* título centralizado */
+    padding: 80px 20px;
+}
+
+.fx-encontrar .titulo {
+    font-family: 'Dancing Script', cursive;
+    font-size: 32px;
+    color: #F5AFAF;
+    margin-bottom: 40px;
+}
+
+/* WRAPPER PARA ALINHAR AS TRÊS DIVS NA MESMA LINHA */
+.contato-wrapper {
+    display: flex;
+    justify-content: space-between; /* distribui horizontalmente */
+    align-items: flex-start;
+    gap: 20px;
+    flex-wrap: nowrap; /* garante linha única em telas grandes */
+}
+
+/* Cada bloco dentro da linha */
+.contato-wrapper > div {
+    flex: 1;
+    min-width: 250px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* conteúdo centralizado dentro do bloco */
+    height: 450px; /* define altura fixa igual para todos */
+}
+
+
+/* Links de redes sociais */
+.link-rsocial {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.link-rsocial a img {
+    width: 50px;
+    height: 50px;
+    transition: transform 0.3s;
+}
+
+.link-rsocial a img:hover {
+    transform: scale(1.2);
+}
+
+/* Formulário */
+.formulario {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Mapa */
+.google {
+    display: flex;
+    justify-content: center;
+}
+
+/* =========================
+   RESPONSIVIDADE
+========================= */
+@media (max-width: 1024px) { /* telas menores que 10 polegadas */
+    .contato-wrapper {
+        flex-direction: column; /* quebra em coluna */
+        align-items: center;
+    }
+    .contato-wrapper > div {
+        width: 90%; /* ocupa quase toda a largura em mobile */
+        margin-bottom: 20px;
+    }
+}
+/* =========================
+   BOTÃO VOLTAR AO TOPO FIXO
+========================= */
+#voltar-ao-topo {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background-color: #F5AFAF;
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    padding: 12px 20px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    transition: 0.3s;
+    z-index: 1000; /* garante que fique acima de outros elementos */
+}
+
+#voltar-ao-topo:hover {
+    background-color: #e79898;
+    transform: translateY(-3px);
+}
